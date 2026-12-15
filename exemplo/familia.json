@@ -1,0 +1,191 @@
+{
+  "familia": "Família Almeida Prado (fictícia)",
+  "referenciaAno": 2026,
+  "pessoas": [
+    {
+      "id": "joao",
+      "nome": "João Almeida",
+      "nascimento": "1898",
+      "falecimento": "1971",
+      "localNascimento": "Vila Esperança",
+      "conjuges": [
+        "maria"
+      ],
+      "fontes": [
+        {
+          "tipo": "registro paroquial",
+          "titulo": "Livro de batismos nº 4",
+          "ano": 1898,
+          "referencia": "fl. 112"
+        }
+      ],
+      "notas": "Ferreiro; chegou à vila ainda criança (relato da família)."
+    },
+    {
+      "id": "maria",
+      "nome": "Maria Prado Almeida",
+      "nascimento": "1902",
+      "falecimento": "1988",
+      "localNascimento": "Vila Esperança",
+      "conjuges": [
+        "joao"
+      ],
+      "fontes": [
+        {
+          "tipo": "certidão",
+          "titulo": "Certidão de nascimento",
+          "ano": 1902
+        },
+        {
+          "tipo": "foto",
+          "titulo": "Retrato de casamento, sépia",
+          "ano": 1921
+        }
+      ]
+    },
+    {
+      "id": "antonio",
+      "nome": "Antônio Almeida",
+      "nascimento": "1924",
+      "falecimento": "2001",
+      "localNascimento": "Vila Esperança",
+      "paiId": "joao",
+      "maeId": "maria",
+      "conjuges": [
+        "clara"
+      ],
+      "fontes": [
+        {
+          "tipo": "certidão",
+          "titulo": "Certidão de nascimento",
+          "ano": 1924
+        }
+      ]
+    },
+    {
+      "id": "rosa",
+      "nome": "Rosa Almeida Santos",
+      "nascimento": "1927",
+      "localNascimento": "Vila Esperança",
+      "paiId": "joao",
+      "maeId": "maria",
+      "fontes": [
+        {
+          "tipo": "relato oral",
+          "titulo": "Entrevista gravada com a família",
+          "ano": 2019
+        }
+      ]
+    },
+    {
+      "id": "clara",
+      "nome": "Clara Nunes Almeida",
+      "nascimento": "1929",
+      "falecimento": "2015",
+      "conjuges": [
+        "antonio"
+      ],
+      "fontes": []
+    },
+    {
+      "id": "pedro",
+      "nome": "Pedro Almeida",
+      "nascimento": "1952",
+      "localNascimento": "Cidade Alta",
+      "paiId": "antonio",
+      "maeId": "clara",
+      "conjuges": [
+        "lucia"
+      ],
+      "fontes": [
+        {
+          "tipo": "certidão",
+          "titulo": "Certidão de nascimento",
+          "ano": 1952
+        }
+      ]
+    },
+    {
+      "id": "helena",
+      "nome": "Helena Almeida Rocha",
+      "nascimento": "1955",
+      "localNascimento": "Cidade Alta",
+      "paiId": "antonio",
+      "maeId": "clara",
+      "fontes": [
+        {
+          "tipo": "certidão",
+          "titulo": "Certidão de nascimento",
+          "ano": 1955
+        }
+      ]
+    },
+    {
+      "id": "lucia",
+      "nome": "Lúcia Ferreira Almeida",
+      "nascimento": "1954",
+      "conjuges": [
+        "pedro"
+      ],
+      "fontes": []
+    },
+    {
+      "id": "beatriz",
+      "nome": "Beatriz Almeida",
+      "nascimento": "1980",
+      "localNascimento": "Cidade Alta",
+      "paiId": "pedro",
+      "maeId": "lucia",
+      "fontes": [
+        {
+          "tipo": "certidão",
+          "titulo": "Certidão de nascimento",
+          "ano": 1980
+        }
+      ]
+    },
+    {
+      "id": "tomas",
+      "nome": "Tomás Almeida",
+      "nascimento": "1984",
+      "localNascimento": "Cidade Alta",
+      "paiId": "pedro",
+      "maeId": "lucia",
+      "fontes": []
+    },
+    {
+      "id": "alice",
+      "nome": "Alice Almeida",
+      "nascimento": "2012",
+      "localNascimento": "Cidade Alta",
+      "maeId": "beatriz",
+      "fontes": [
+        {
+          "tipo": "certidão",
+          "titulo": "Certidão de nascimento",
+          "ano": 2012
+        }
+      ]
+    }
+  ],
+  "eventos": [
+    {
+      "data": "1921",
+      "tipo": "casamento",
+      "pessoaId": "joao",
+      "descricao": "João Almeida e Maria Prado se casam em Vila Esperança"
+    },
+    {
+      "data": "1950",
+      "tipo": "mudança",
+      "pessoaId": "antonio",
+      "descricao": "Antônio e Clara se mudam para Cidade Alta"
+    },
+    {
+      "data": "1979",
+      "tipo": "casamento",
+      "pessoaId": "pedro",
+      "descricao": "Pedro Almeida e Lúcia Ferreira se casam"
+    }
+  ]
+}
