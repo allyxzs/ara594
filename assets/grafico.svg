@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1100" viewBox="0 0 760 1100" role="img" aria-label="Árvore genealógica desenhada">
+<defs><radialGradient id="papel" cx="50%" cy="38%" r="85%"><stop offset="0%" stop-color="#f3e5c3"/><stop offset="70%" stop-color="#e8d3a5"/><stop offset="100%" stop-color="#d9bd85"/></radialGradient></defs>
+<rect width="760" height="1100" fill="url(#papel)"/>
+<rect x="14" y="14" width="732" height="1072" fill="none" stroke="#8a6a3b" stroke-width="2"/>
+<rect x="22" y="22" width="716" height="1056" fill="none" stroke="#8a6a3b" stroke-width="0.8"/>
+<text x="380" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#4a3418">Família Almeida Prado (fictícia)</text>
+<text x="380" y="82" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#7a5a2e">retratos fictícios desenhados · ARA 594 Genealogia</text>
+<path d="M 110 202 C 110 245, 110 245, 110 284" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 110 202 C 124 227, 100 261, 110 284" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 650 202 C 650 245, 110 245, 110 284" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 650 202 C 664 227, 100 261, 110 284" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 110 202 C 110 245, 650 245, 650 284" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 110 202 C 124 227, 640 261, 650 284" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 650 202 C 650 245, 650 245, 650 284" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 650 202 C 664 227, 640 261, 650 284" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 110 392 C 110 435, 110 435, 110 474" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 110 392 C 124 417, 100 451, 110 474" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 380 392 C 380 435, 110 435, 110 474" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 380 392 C 394 417, 100 451, 110 474" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 110 392 C 110 435, 650 435, 650 474" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 110 392 C 124 417, 640 451, 650 474" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 380 392 C 380 435, 650 435, 650 474" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 380 392 C 394 417, 640 451, 650 474" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 110 582 C 110 625, 110 625, 110 664" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 110 582 C 124 607, 100 641, 110 664" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 380 582 C 380 625, 110 625, 110 664" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 380 582 C 394 607, 100 641, 110 664" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 110 582 C 110 625, 650 625, 650 664" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 110 582 C 124 607, 640 641, 650 664" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 380 582 C 380 625, 650 625, 650 664" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 380 582 C 394 607, 640 641, 650 664" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 110 772 C 110 815, 380 815, 380 854" fill="none" stroke="#6b4a26" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 110 772 C 124 797, 370 831, 380 854" fill="none" stroke="#8a6a3b" stroke-width="1" opacity="0.55"/>
+<path d="M 150 150 Q 380 124 610 150" fill="none" stroke="#9c4a2f" stroke-width="1.8" stroke-dasharray="1 5" stroke-linecap="round"/>
+<path d="M 150 340 Q 245 314 340 340" fill="none" stroke="#9c4a2f" stroke-width="1.8" stroke-dasharray="1 5" stroke-linecap="round"/>
+<path d="M 150 530 Q 245 504 340 530" fill="none" stroke="#9c4a2f" stroke-width="1.8" stroke-dasharray="1 5" stroke-linecap="round"/>
+<g data-pessoa="joao">
+<ellipse cx="110" cy="150" rx="42" ry="54" fill="#f7ecd2" stroke="#c9a86a" stroke-width="4"/>
+<ellipse cx="110" cy="150" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-joao"><ellipse cx="110" cy="150" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-joao)"><rect x="76" y="104" width="68" height="92" fill="#dcc08d"/><circle cx="110" cy="138" r="15" fill="#7a5a34"/><path d="M 86 196 Q 110 158 134 196 Z" fill="#5d4225"/><path d="M 95 128 Q 110 116 125 128 L 123 138 Q 110 130 97 138 Z" fill="#4a3418"/></g>
+<rect x="22" y="208" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="110" y="224" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">João Almeida</text>
+<text x="110" y="242" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">1898–1971</text>
+</g>
+<g data-pessoa="maria">
+<ellipse cx="650" cy="150" rx="42" ry="54" fill="#f7ecd2" stroke="#c9a86a" stroke-width="4"/>
+<ellipse cx="650" cy="150" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-maria"><ellipse cx="650" cy="150" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-maria)"><rect x="616" y="104" width="68" height="92" fill="#dcc08d"/><circle cx="650" cy="138" r="15" fill="#7a5a34"/><path d="M 626 196 Q 650 158 674 196 Z" fill="#5d4225"/><path d="M 635 128 Q 650 116 665 128 L 663 138 Q 650 130 637 138 Z" fill="#4a3418"/></g>
+<rect x="562" y="208" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="650" y="224" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">Maria Prado Almeida</text>
+<text x="650" y="242" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">1902–1988</text>
+</g>
+<g data-pessoa="antonio">
+<ellipse cx="110" cy="340" rx="42" ry="54" fill="#f7ecd2" stroke="#b98d52" stroke-width="4"/>
+<ellipse cx="110" cy="340" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-antonio"><ellipse cx="110" cy="340" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-antonio)"><rect x="76" y="294" width="68" height="92" fill="#dcc08d"/><circle cx="110" cy="328" r="15" fill="#7a5a34"/><path d="M 86 386 Q 110 348 134 386 Z" fill="#5d4225"/><path d="M 95 318 Q 110 306 125 318 L 123 328 Q 110 320 97 328 Z" fill="#4a3418"/></g>
+<rect x="22" y="398" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="110" y="414" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">Antônio Almeida</text>
+<text x="110" y="432" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">1924–2001</text>
+</g>
+<g data-pessoa="rosa">
+<ellipse cx="650" cy="340" rx="42" ry="54" fill="#f7ecd2" stroke="#b98d52" stroke-width="4"/>
+<ellipse cx="650" cy="340" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-rosa"><ellipse cx="650" cy="340" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-rosa)"><rect x="616" y="294" width="68" height="92" fill="#dcc08d"/><circle cx="650" cy="328" r="15" fill="#7a5a34"/><path d="M 626 386 Q 650 348 674 386 Z" fill="#5d4225"/><path d="M 635 318 Q 650 306 665 318 L 663 328 Q 650 320 637 328 Z" fill="#4a3418"/></g>
+<rect x="562" y="398" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="650" y="414" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">Rosa Almeida Santos</text>
+<text x="650" y="432" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">1927–</text>
+</g>
+<g data-pessoa="clara">
+<ellipse cx="380" cy="340" rx="42" ry="54" fill="#f7ecd2" stroke="#b98d52" stroke-width="4"/>
+<ellipse cx="380" cy="340" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-clara"><ellipse cx="380" cy="340" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-clara)"><rect x="346" y="294" width="68" height="92" fill="#dcc08d"/><circle cx="380" cy="328" r="15" fill="#7a5a34"/><path d="M 356 386 Q 380 348 404 386 Z" fill="#5d4225"/><path d="M 365 318 Q 380 306 395 318 L 393 328 Q 380 320 367 328 Z" fill="#4a3418"/></g>
+<circle cx="416" cy="296" r="10" fill="#9c4a2f"/><text x="416" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#f7ecd2">?</text>
+<rect x="292" y="398" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="380" y="414" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">Clara Nunes Almeida</text>
+<text x="380" y="432" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">1929–2015</text>
+</g>
+<g data-pessoa="pedro">
+<ellipse cx="110" cy="530" rx="42" ry="54" fill="#f7ecd2" stroke="#a87c44" stroke-width="4"/>
+<ellipse cx="110" cy="530" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-pedro"><ellipse cx="110" cy="530" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-pedro)"><rect x="76" y="484" width="68" height="92" fill="#dcc08d"/><circle cx="110" cy="518" r="15" fill="#7a5a34"/><path d="M 86 576 Q 110 538 134 576 Z" fill="#5d4225"/><path d="M 95 508 Q 110 496 125 508 L 123 518 Q 110 510 97 518 Z" fill="#4a3418"/></g>
+<rect x="22" y="588" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="110" y="604" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">Pedro Almeida</text>
+<text x="110" y="622" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">1952–</text>
+</g>
+<g data-pessoa="helena">
+<ellipse cx="650" cy="530" rx="42" ry="54" fill="#f7ecd2" stroke="#a87c44" stroke-width="4"/>
+<ellipse cx="650" cy="530" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-helena"><ellipse cx="650" cy="530" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-helena)"><rect x="616" y="484" width="68" height="92" fill="#dcc08d"/><circle cx="650" cy="518" r="15" fill="#7a5a34"/><path d="M 626 576 Q 650 538 674 576 Z" fill="#5d4225"/><path d="M 635 508 Q 650 496 665 508 L 663 518 Q 650 510 637 518 Z" fill="#4a3418"/></g>
+<rect x="562" y="588" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="650" y="604" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">Helena Almeida Rocha</text>
+<text x="650" y="622" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">1955–</text>
+</g>
+<g data-pessoa="lucia">
+<ellipse cx="380" cy="530" rx="42" ry="54" fill="#f7ecd2" stroke="#a87c44" stroke-width="4"/>
+<ellipse cx="380" cy="530" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-lucia"><ellipse cx="380" cy="530" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-lucia)"><rect x="346" y="484" width="68" height="92" fill="#dcc08d"/><circle cx="380" cy="518" r="15" fill="#7a5a34"/><path d="M 356 576 Q 380 538 404 576 Z" fill="#5d4225"/><path d="M 365 508 Q 380 496 395 508 L 393 518 Q 380 510 367 518 Z" fill="#4a3418"/></g>
+<circle cx="416" cy="486" r="10" fill="#9c4a2f"/><text x="416" y="490" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#f7ecd2">?</text>
+<rect x="292" y="588" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="380" y="604" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">Lúcia Ferreira Almeida</text>
+<text x="380" y="622" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">1954–</text>
+</g>
+<g data-pessoa="beatriz">
+<ellipse cx="110" cy="720" rx="42" ry="54" fill="#f7ecd2" stroke="#96703c" stroke-width="4"/>
+<ellipse cx="110" cy="720" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-beatriz"><ellipse cx="110" cy="720" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-beatriz)"><rect x="76" y="674" width="68" height="92" fill="#dcc08d"/><circle cx="110" cy="708" r="15" fill="#7a5a34"/><path d="M 86 766 Q 110 728 134 766 Z" fill="#5d4225"/><path d="M 95 698 Q 110 686 125 698 L 123 708 Q 110 700 97 708 Z" fill="#4a3418"/></g>
+<rect x="22" y="778" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="110" y="794" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">Beatriz Almeida</text>
+<text x="110" y="812" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">1980–</text>
+</g>
+<g data-pessoa="tomas">
+<ellipse cx="650" cy="720" rx="42" ry="54" fill="#f7ecd2" stroke="#96703c" stroke-width="4"/>
+<ellipse cx="650" cy="720" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-tomas"><ellipse cx="650" cy="720" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-tomas)"><rect x="616" y="674" width="68" height="92" fill="#dcc08d"/><circle cx="650" cy="708" r="15" fill="#7a5a34"/><path d="M 626 766 Q 650 728 674 766 Z" fill="#5d4225"/><path d="M 635 698 Q 650 686 665 698 L 663 708 Q 650 700 637 708 Z" fill="#4a3418"/></g>
+<circle cx="686" cy="676" r="10" fill="#9c4a2f"/><text x="686" y="680" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#f7ecd2">?</text>
+<rect x="562" y="778" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="650" y="794" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">Tomás Almeida</text>
+<text x="650" y="812" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">1984–</text>
+</g>
+<g data-pessoa="alice">
+<ellipse cx="380" cy="910" rx="42" ry="54" fill="#f7ecd2" stroke="#846233" stroke-width="4"/>
+<ellipse cx="380" cy="910" rx="35" ry="47" fill="#e6cf9f" stroke="#8a6a3b" stroke-width="1"/>
+<clipPath id="oval-alice"><ellipse cx="380" cy="910" rx="34" ry="46"/></clipPath>
+<g clip-path="url(#oval-alice)"><rect x="346" y="864" width="68" height="92" fill="#dcc08d"/><circle cx="380" cy="898" r="15" fill="#7a5a34"/><path d="M 356 956 Q 380 918 404 956 Z" fill="#5d4225"/><path d="M 365 888 Q 380 876 395 888 L 393 898 Q 380 890 367 898 Z" fill="#4a3418"/></g>
+<rect x="292" y="968" width="176" height="42" fill="#f0dfb6" opacity="0.92"/>
+<text x="380" y="984" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" fill="#4a3418">Alice Almeida</text>
+<text x="380" y="1002" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" fill="#7a5a2e">2012–</text>
+</g>
+<text x="380" y="1066" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#7a5a2e">selo “?” = pessoa ainda sem fonte citada · gerado localmente pelo ARA 594</text>
+</svg>
