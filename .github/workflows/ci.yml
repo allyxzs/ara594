@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara594
+          ./bin/ara594 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara594 demo
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara594 grafico > /tmp/ara594-grafico.svg
+          diff assets/grafico.svg /tmp/ara594-grafico.svg
+      - name: CLI do domínio
+        run: |
+          ./bin/ara594 analisar exemplo/familia.json > /dev/null
+          ./bin/ara594 ancestrais alice
+          ./bin/ara594 comum beatriz helena
+          ./bin/ara594 lacunas
+          ./bin/ara594 linha-do-tempo
